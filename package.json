@@ -13,7 +13,8 @@
 		"check": "oxfmt && oxlint --fix",
 		"test": "echo \"Error: no test specified\" && exit 1",
 		"mock": "prism mock ./openapi.yaml",
-		"petstore": "prism mock https://raw.githack.com/OAI/OpenAPI-Specification/master/examples/v3.0/petstore-expanded.yaml"
+		"petstore": "prism mock https://raw.githack.com/OAI/OpenAPI-Specification/master/examples/v3.0/petstore-expanded.yaml",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"devDependencies": {
 		"@stoplight/prism-cli": "^5.16.0"
